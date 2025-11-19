@@ -1,37 +1,174 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌸 Seoul Mirage Cosmetics — Modern E-commerce Platform
 
-## Getting Started
+A premium, fully-featured e-commerce platform built for **Seoul Mirage**, a brand dedicated to bringing innovative, clean, and science-driven Korean skincare to the UAE market.
+This project is built with a scalable full-stack architecture, optimized UI, multilingual support, advanced state management, and an admin dashboard for complete business control.
 
-First, run the development server:
+Live Demo → **[https://seoulmirage.com/en](https://seoulmirage.com/en)**
+GitHub → **[https://github.com/badhon252/seoulmirage](https://github.com/badhon252/seoulmirage)**
+
+---
+
+## 🌟 About the Brand
+
+**Seoul Mirage** delivers trusted Korean skincare and haircare products, carefully curated for effectiveness, clean ingredients, and innovation. The platform helps individuals and professionals discover world-class Korean beauty backed by science and advanced formulations.
+
+> *Inspired by Korea. Curated for You.*
+
+---
+
+## 🚀 Tech Stack
+
+### **Frontend**
+
+* **Next.js 14**
+* **TypeScript**
+* **Tailwind CSS**
+* **Zustand** (global state)
+* **Redux** (legacy modules)
+* **TanStack React Query**
+* **Framer Motion**
+* **Radix UI Components**
+* **Next Auth**
+* **Lucide Icons**
+
+### **Backend**
+
+* **Node.js**
+* **Express**
+* **MongoDB**
+* **RESTful API**
+
+---
+
+## 🛒 Core Features
+
+### 🌐 Customer-Facing
+
+* Full **e-commerce experience**
+* Product catalog with:
+
+  * Categories
+  * Filters
+  * Sorting
+* Product details page
+* Shopping cart
+* Secure checkout
+* Payment gateway integration
+* Product search
+* Product reviews
+* Responsive design (mobile-first)
+
+### 🎛️ Admin Dashboard
+
+* Product management (CRUD)
+* Order processing & tracking
+* Customer management
+* Inventory management
+* Sales analytics & reporting
+* Store configurations
+
+---
+
+## 📦 Project Structure
+
+```
+seoul-mirage-frontend/
+│── app/               # Next.js app directory
+│── components/        # Reusable UI components
+│── hooks/             # Custom hooks (React Query, Zustand, etc.)
+│── lib/               # Utilities, API handlers
+│── public/            # Static assets
+│── styles/            # Tailwind and global styles
+│── types/             # TypeScript interfaces
+│── package.json
+│── README.md
+```
+
+---
+
+## 🗂️ Installation & Setup
+
+1. **Clone the repo**
+
+```bash
+git clone https://github.com/badhon252/seoulmirage
+cd seoul-mirage-frontend
+```
+
+2. **Install dependencies**
+
+```bash
+npm install
+```
+
+3. **Start development server**
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open in browser:
+   **[http://localhost:3000](http://localhost:3000)**
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Available Scripts
 
-## Learn More
+| Command         | Description              |
+| --------------- | ------------------------ |
+| `npm run dev`   | Start development server |
+| `npm run build` | Build for production     |
+| `npm run start` | Start production server  |
+| `npm run lint`  | Run ESLint               |
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📦 Key Dependencies
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Some notable packages used:
 
-## Deploy on Vercel
+* `next`, `react`, `react-dom`
+* `zustand` — lightweight state management
+* `@tanstack/react-query` — server state & caching
+* `tailwindcss`, `clsx`, `tailwind-merge`
+* `radix-ui` components
+* `react-hook-form` + `zod` — forms & validation
+* `embla-carousel-react` — carousels
+* `next-auth` — authentication
+* `framer-motion` — animations
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Full list available in **package.json**.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# seoulmirage-frontend
+---
+
+## 🌍 Deployment
+
+The project is optimized for deployment on:
+
+* **Vercel**
+* **AWS**
+* **Netlify**
+* **Dockerized Node server**
+
+---
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!
+Feel free to submit a PR or open an issue.
+
+---
+
+## 📄 License
+
+This project is proprietary and owned by **Seoul Mirage Cosmetics**.
+All rights reserved.
+
+---
+
+## 👨‍💻 Author
+
+**Khalid Hossain Badhon**
+Frontend Engineer • MERN Developer
+GitHub: [https://github.com/badhon252](https://github.com/badhon252)
+Portfolio: *[https://khalid-v2.vercel.app/](https://khalid-v2.vercel.app/)*
